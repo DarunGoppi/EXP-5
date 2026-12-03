@@ -61,16 +61,13 @@ In a Zener voltage regulator, the Zener diode is connected in reverse bias in pa
 
 ### A. Line regulation
 
-<img width="1280" height="960" alt="ex-5_1" src="https://github.com/user-attachments/assets/8d701df4-3f44-42d9-bdea-765cb6f5bdfe" />
-
-
+<img width="1280" height="952" alt="ex-5_2" src="https://github.com/user-attachments/assets/de7f8676-8990-4e8b-a50c-4b20d511bfa4" />
 
 **Figure 1:** Zener voltage regulator – line regulation
 
 ### B. Load regulation
 
-<img width="1280" height="952" alt="ex-5_2" src="https://github.com/user-attachments/assets/de7f8676-8990-4e8b-a50c-4b20d511bfa4" />
-
+<img width="1280" height="960" alt="ex-5_1" src="https://github.com/user-attachments/assets/8d701df4-3f44-42d9-bdea-765cb6f5bdfe" />
 
 **Figure 2:** Zener voltage regulator – load regulation
 
